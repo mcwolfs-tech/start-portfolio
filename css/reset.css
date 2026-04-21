@@ -1,0 +1,72 @@
+/* ---------------------------------------------------------
+   RESET CSS MODERNE
+   Objectif : repartir d'une base propre et cohérente
+---------------------------------------------------------- */
+
+/* 1. Box-sizing moderne : tout inclut padding + border */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 2. Suppression des marges par défaut sur les éléments courants */
+body,
+h1, h2, h3, h4, h5, h6,
+p,
+figure,
+blockquote,
+dl, dd {
+    margin: 0;
+}
+
+/* 3. Corps de page : base typographique propre */
+body {
+    min-height: 100vh;              /* Toujours au moins la hauteur de l'écran */
+    line-height: 1.5;               /* Lisibilité améliorée */
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 4. Listes : si tu veux des listes sans puces, tu peux ajouter role="list" */
+ul[role="list"],
+ol[role="list"] {
+    list-style: none;
+}
+
+/* 5. Images et médias : responsives par défaut */
+img,
+picture,
+video,
+canvas,
+svg {
+    max-width: 100%;
+    display: block;
+}
+
+/* 6. Formulaires : héritent de la police globale */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* 7. Gestion des mots longs pour éviter les débordements */
+p,
+h1, h2, h3, h4, h5, h6 {
+    overflow-wrap: break-word;
+}
+
+/* 8. Accessibilité : réduction des animations si l'utilisateur le demande */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+

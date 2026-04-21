@@ -1,0 +1,310 @@
+/* ---------------------------------------------------------
+   CONFIGURATION GÉNÉRALE
+---------------------------------------------------------- */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 3000px;
+    margin: 0 auto;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.wrapper {
+    background-color: #e0e0e0;
+    padding: 0px;
+    margin: 0px;
+}
+
+h3 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 35px;
+    padding: 10px 0;
+}
+
+.services h2,
+.folio h2,
+.logos h2 {
+    display: block;
+    width: 100%;
+    margin: 0 auto 10px 35px;
+    padding: 0;
+}
+
+h1, h2, nav ul li {
+    font-family: 'Cabin Sketch', sans-serif;
+    letter-spacing: 1px;
+}
+
+body, p, h3, h4, h5, h6, a, span, div {
+    font-family: 'Comfortaa', Arial, sans-serif;
+}
+
+/* ---------------------------------------------------------
+   NAVIGATION
+---------------------------------------------------------- */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(4px);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.navbar ul {
+    display: flex;
+    flex-direction: row;
+    gap: 45px;
+    list-style: none;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    font-weight: 500;
+    font-family: 'Cabin Sketch', sans-serif;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* ---------------------------------------------------------
+   HEADER
+---------------------------------------------------------- */
+
+.hero {
+    height: 85vh;
+    background-image: url("../images/header.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    margin-top: -70px;
+    z-index: 0;
+}
+
+.hero-title {
+    font-size: 90px;
+    margin: 20px;
+    color: white;
+    font-weight: bold;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+/* ---------------------------------------------------------
+   SECTION FOLIO
+---------------------------------------------------------- */
+
+.folio {
+    padding: 40px 20px;
+}
+
+.folio h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+    align-items: flex-start;
+}
+
+.gallery img {
+    flex: 0 0 calc(25% - 15px);
+    width: calc(25% - 15px);
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.02);
+    filter: brightness(1.1);
+}
+
+.gallery-last {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 20px;
+    max-width: 100%;
+    margin-top: 20px;
+    box-sizing: border-box;
+}
+
+.gallery-last img {
+    flex: 0 0 calc(25% - 15px);
+    width: calc(25% - 15px);
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    transition: 0.3s;
+}
+
+.gallery-last img:hover {
+    transform: scale(1.02);
+    filter: brightness(1.1);
+}
+
+/* ---------------------------------------------------------
+   SECTION LOGOS
+---------------------------------------------------------- */
+
+.logos {
+    padding: 40px 20px;
+}
+
+.logos h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.gallery-logos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.gallery-logos img {
+    flex: 0 0 calc(25% - 30px);
+    width: calc(25% - 30px);
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.gallery-logos img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+.gallery-logos img:nth-child(17) {
+    margin-left: calc(25% - 30px + 40px);
+}
+
+/* ---------------------------------------------------------
+   SECTION SERVICES
+---------------------------------------------------------- */
+
+.services {
+    padding: 40px 20px;
+}
+
+.services h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.services-columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.services-columns p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* ---------------------------------------------------------
+   FOOTER
+---------------------------------------------------------- */
+
+.footer {
+    width: 100%;
+    height: 35vh;
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 20px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-socials a svg {
+    width: 28px;
+    height: 28px;
+    transition: 0.3s;
+}
+
+.footer-socials a:hover svg {
+    transform: scale(1.2);
+    opacity: 0.8;
+}
+
+/* ---------------------------------------------------------
+   BOUTON RETOUR EN HAUT
+---------------------------------------------------------- */
+
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 40px;
+    z-index: 9999;
+    background-color: #000;
+    color: #fff;
+    font-size: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.back-to-top:hover {
+    background-color: #444;
+    transform: scale(1.1);
+}
